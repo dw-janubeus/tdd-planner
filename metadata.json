@@ -1,0 +1,5 @@
+{
+  "name": "GamePlan",
+  "description": "A dynamic multi-page planning document for game development, featuring 3D visualizations and modular task management.",
+  "requestFramePermissions": []
+}
